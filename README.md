@@ -5,9 +5,8 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Javali%20Ajayakumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/javali-ajayakumar10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Javali%20Ajayakumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/javaliajayakumar)
 [![npm](https://img.shields.io/badge/npm-%40ajaymyth-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~ajaymyth)
-[![YouTube](https://img.shields.io/badge/YouTube-Myth%20Musics%20%26%20More-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@MythMusicsandMore)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--4829--6726-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-4829-6726)
 
 </div>
@@ -38,8 +37,6 @@ institution: GTTC College Magadi, Karnataka
 role:
   - Protocol Engineer (AfterLink — custom binary TCP protocol on npm)
   - AI/ML Developer & AI-powered App Builder
-  - B2B Demand Generation @ SchemaOrbit
-  - Freelance AI App Developer (Upwork)
   - Content Creator (YouTube · LinkedIn)
 
 achievements:
@@ -96,8 +93,8 @@ currently_building:
 
 ```
 v1.0.0 ████████████████████ released ✅
-v1.1.0 ████████████░░░░░░░░ TLS · Compression · Rate limiting
-v1.2.0 ████████░░░░░░░░░░░░ CLI · Browser SDK · TypeScript types
+v1.1.0 ████████████░░░░░░░░ released ✅
+v1.2.0 ████████░░░░░░░░░░░░ released ✅
 v2.0.0 ████░░░░░░░░░░░░░░░░ Redis clustering · Python/Dart SDKs
 ```
 
@@ -126,7 +123,6 @@ v2.0.0 ████░░░░░░░░░░░░░░░░ Redis cluste
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Claude%20API-191919?style=flat-square&logo=anthropic&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 **Cloud & Infra**
 
@@ -149,7 +145,6 @@ v2.0.0 ████░░░░░░░░░░░░░░░░ Redis cluste
 | **AfterX** | Rust-based AI/ML-optimized programming language | Rust · Cranelift · PyO3 | 🔬 Research |
 | **OwnBuildX AI** | RAG-based AI coding assistant | Python · LangChain | 🔨 Building |
 | **AfterTask** | Encrypted terminal-first task manager | Node.js · Supabase · Redis | 🔨 Building |
-| **B2B Cold Email Pitch Generator** | AI-powered email personalization engine | React · Vite · Claude API | 🟢 Active |
 | **[trovvin.do](https://github.com/AJAYMYTH/trovvin.do)** | Web project | HTML | 🔨 Building |
 
 ---
@@ -175,8 +170,7 @@ v2.0.0 ████░░░░░░░░░░░░░░░░ Redis cluste
 
 - 📍 **Diploma — AI & Machine Learning**, GTTC College Magadi, Karnataka
 - 🏆 **Karnataka State Skill Olympics** — AWS Cloud Computing
-- 💼 **Demand Generation & B2B Sales**, SchemaOrbit — LinkedIn prospecting, outreach automation
-- 🎸 **Content Creator** — [Myth Musics and More](https://youtube.com/@MythMusicsandMore) · AJAY GAMING IK
+- 🎸 **Content Creator** - AJAY GAMING IK
 
 ---
 
@@ -186,10 +180,10 @@ v2.0.0 ████░░░░░░░░░░░░░░░░ Redis cluste
 
 | Platform | Link |
 |---|---|
-| 💼 LinkedIn | [linkedin.com/in/javali-ajayakumar10](https://linkedin.com/in/javali-ajayakumar10) |
-| 📦 npm | [@ajaymyth](https://www.npmjs.com/~ajaymyth) |
+| 💼 LinkedIn | [linkedin.com/in/javali-ajayakumar10](https://linkedin.com/in/javaliajayakumar) |
+| 📦 npm | [@ajay.j_dev](https://www.npmjs.com/~ajay.j_dev) |
 | 🔬 ORCID | [0009-0000-4829-6726](https://orcid.org/0009-0000-4829-6726) |
-| 📚 AfterLink Docs | [afterlinkdocs.vercel.app](https://afterlinkdocs.vercel.app) |
+| 📚 AfterLink Docs | [afterlinkdocs.vercel.app](https://afterlink-docs.vercel.app) |
 
 </div>
 
