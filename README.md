@@ -209,11 +209,10 @@ mission:
 
 <div align="center">
 
-<a href="https://linkedin.com/in/javaliajayakumar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-<a href="https://www.npmjs.com/~ajay.j_dev"><img src="https://img.shields.io/badge/npm-@ajay.j__dev-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>&nbsp;
-<a href="https://afterlink-docs.vercel.app"><img src="https://img.shields.io/badge/AfterLink-Docs-00d4ff?style=for-the-badge&logo=vercel&logoColor=black" /></a>&nbsp;
-<a href="https://orcid.org/0009-0000-4829-6726"><img src="https://img.shields.io/badge/ORCID-Research-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
-<a href="https://gravatar.com/whisperspurplef147c4fec9"><img src="https://img.shields.io/badge/Gravatar?style=for-the-badge&logo=gravatr&logoColor=white" /></a>
+<a href="https://linkedin.com/in/javaliajayakumar"><img src="https://img.shields.io/badge/LinkedIn-Javali%20Ajayakumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+<a href="https://www.npmjs.com/~ajay.j_dev"><img src="https://img.shields.io/badge/npm-%40ajay.j__dev-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>&nbsp;
+<a href="https://orcid.org/0009-0000-4829-6726"><img src="https://img.shields.io/badge/ORCID-0009--0000--4829--6726-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>&nbsp;
+<a href="https://gravatar.com/whisperspurplef147c4fec9"><img src="https://img.shields.io/badge/Gravatar-Profile-1E8CBE?style=for-the-badge&logo=gravatar&logoColor=white" /></a>
 
 </div>
 
