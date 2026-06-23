@@ -213,6 +213,7 @@ mission:
 <a href="https://www.npmjs.com/~ajay.j_dev"><img src="https://img.shields.io/badge/npm-@ajay.j__dev-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>&nbsp;
 <a href="https://afterlink-docs.vercel.app"><img src="https://img.shields.io/badge/AfterLink-Docs-00d4ff?style=for-the-badge&logo=vercel&logoColor=black" /></a>&nbsp;
 <a href="https://orcid.org/0009-0000-4829-6726"><img src="https://img.shields.io/badge/ORCID-Research-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+<a href="https://gravatar.com/whisperspurplef147c4fec9"><img src="https://img.shields.io/badge/Gravatar?style=for-the-badge&logo=gravatr&logoColor=white" /></a>
 
 </div>
 
