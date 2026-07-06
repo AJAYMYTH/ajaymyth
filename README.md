@@ -112,7 +112,7 @@ mission:
   v1.0.0  ████████████████████  ✅  Core protocol · pub/sub · MessagePack
   v1.1.0  ████████████████████  ✅  TLS/SSL · compression · rate limiting
   v1.2.0  ████████████████████  ✅  CLI tooling · browser SDK · TypeScript
-  v2.0.0  ████░░░░░░░░░░░░░░░░  🚀  Redis clustering · Python/Dart · Prometheus
+  v2.0.0  ████████████████████  ✅ Redis clustering · Python/Dart 
 ```
 
 ---
