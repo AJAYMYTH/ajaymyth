@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AJAYMYTH — GitHub Profile Cards Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #16181d;
+      color: #e6edf3;
+      padding: 20px 16px 48px;
+    }
+    .toolbar {
+      max-width: 1840px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+    }
+    .toolbar h1 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .toolbar p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: #8b949e;
+    }
+    .buttons {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      background: #21262d;
+      color: #e6edf3;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button.active {
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #0a0a0a;
+    }
+    .grid {
+      max-width: 1840px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .grid.single {
+      grid-template-columns: minmax(0, 912px);
+      justify-content: center;
+    }
+    .panel {
+      border-radius: 12px;
+      padding: 24px;
+      border: 1px solid #30363d;
+    }
+    .panel.light {
+      background: #ffffff;
+      color: #1f2328;
+      border-color: #d0d7de;
+    }
+    .panel.dark {
+      background: #0d1117;
+      color: #e6edf3;
+      border-color: #30363d;
+    }
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid currentColor;
+      opacity: 0.72;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .readme {
+      width: 100%;
+      max-width: 896px;
+      margin: 0 auto;
+    }
+    .row {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 1.5%;
+      margin: 12px 0;
+    }
+    .row.links {
+      gap: 2%;
+    }
+    .row img {
+      display: block;
+      height: auto;
+    }
+    .row a {
+      display: block;
+      text-decoration: none;
+    }
+    .w100 { width: 100%; }
+    .w49 { width: 49.25%; }
+    .w23 { width: 23.5%; }
+    .w49 img, .w23 img, .w100 img { width: 100%; }
+    @media (max-width: 1200px) {
+      .grid { grid-template-columns: minmax(0, 912px); justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <h1>AJAYMYTH — GitHub Profile Cards Preview</h1>
+      <p>GitHub README width (max 896px) · Pure SVG + CSS keyframes · Subsetted JetBrains Mono embedded</p>
+    </div>
+    <div class="buttons">
+      <button class="active" data-view="both">Both</button>
+      <button data-view="light">Light only</button>
+      <button data-view="dark">Dark only</button>
+    </div>
+  </div>
+
+  <div class="grid" id="grid">
+    <section class="panel light" id="panel-light">
+      <div class="panel-header">
+        <span>AJAYMYTH / README.md</span>
+        <span>Light theme (#FFFFFF)</span>
+      </div>
+      <div class="readme" id="readme-light"></div>
+    </section>
+
+    <section class="panel dark" id="panel-dark">
+      <div class="panel-header">
+        <span>AJAYMYTH / README.md</span>
+        <span>Dark theme (#0D1117)</span>
+      </div>
+      <div class="readme" id="readme-dark"></div>
+    </section>
+  </div>
+
+  <script>
+    const projects = [
+      { url: 'https://github.com/AJAYMYTH/AfterLink', alt: 'AfterLink' },
+      { url: 'https://github.com/AJAYMYTH/IQOO-Hackathon-2026', alt: 'IQOO-Hackathon-2026' },
+      { url: 'https://github.com/AJAYMYTH/MCPmg', alt: 'MCPmg' },
+      { url: 'https://github.com/AJAYMYTH/dracula-dl', alt: 'dracula-dl' }
+    ];
+    const links = [
+      { url: 'https://www.instagram.com/ajaymyth.sh/', alt: 'Instagram' },
+      { url: 'https://github.com/AJAYMYTH', alt: 'GitHub' },
+      { url: 'https://www.linkedin.com/in/javaliajayakumar', alt: 'LinkedIn' },
+      { url: 'mailto:javaliajayakumar8574@gmail.com', alt: 'Email' }
+    ];
+
+    function buildReadme(targetId, mode) {
+      const src = (name) => `profile/cards/${name}-${mode}.svg`;
+      document.getElementById(targetId).innerHTML = `
+        <div class="row"><img class="w100" src="${src('header')}" alt="Header"></div>
+        <div class="row"><img class="w100" src="${src('about')}" alt="About"></div>
+        <div class="row"><img class="w100" src="${src('stack')}" alt="Stack"></div>
+        <div class="row">
+          <img class="w49" src="${src('stats')}" alt="Stats">
+          <img class="w49" src="${src('languages')}" alt="Languages">
+        </div>
+        <div class="row"><img class="w100" src="${src('streak')}" alt="Streak"></div>
+        <div class="row"><img class="w100" src="${src('projects-heading')}" alt="Projects"></div>
+        <div class="row">
+          <a class="w49" href="${projects[0].url}" target="_blank" rel="noreferrer"><img src="${src('project-0')}" alt="${projects[0].alt}"></a>
+          <a class="w49" href="${projects[1].url}" target="_blank" rel="noreferrer"><img src="${src('project-1')}" alt="${projects[1].alt}"></a>
+        </div>
+        <div class="row">
+          <a class="w49" href="${projects[2].url}" target="_blank" rel="noreferrer"><img src="${src('project-2')}" alt="${projects[2].alt}"></a>
+          <a class="w49" href="${projects[3].url}" target="_blank" rel="noreferrer"><img src="${src('project-3')}" alt="${projects[3].alt}"></a>
+        </div>
+        <div class="row links">
+          ${links.map((l, i) => `<a class="w23" href="${l.url}" target="_blank" rel="noreferrer"><img src="${src('link-' + i)}" alt="${l.alt}"></a>`).join('')}
+        </div>
+        <div class="row"><img class="w100" src="${src('footer')}" alt="Footer"></div>
+      `;
+    }
+
+    buildReadme('readme-light', 'light');
+    buildReadme('readme-dark', 'dark');
+
+    const grid = document.getElementById('grid');
+    const panelLight = document.getElementById('panel-light');
+    const panelDark = document.getElementById('panel-dark');
+    document.querySelectorAll('button[data-view]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('button[data-view]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const v = btn.dataset.view;
+        panelLight.style.display = v === 'dark' ? 'none' : '';
+        panelDark.style.display = v === 'light' ? 'none' : '';
+        grid.classList.toggle('single', v !== 'both');
+      });
+    });
+  </script>
+</body>
+</html>

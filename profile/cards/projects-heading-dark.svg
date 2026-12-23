@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="84" viewBox="0 0 1280 84" role="img" aria-label="Projects — 4 featured repositories">
+  <title>Projects — 4 featured repositories</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAVsABAAAAAACnAAAAUTAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiwbHhxaBmA/U1RBVF4AZBEICohEhxELJAABNgIkA0QEIAWEPgcgDAcbgQjILgbsZuUOHSo0jGW0GY/vgb0xeP75Tv/3maRZ6UyNFHKmxNThTaWUD2zfZ/pAfZmfEL5ogtxdC9ovSCyCJE84TCDzACB7b39UJRQ2MyViEJLh7zzx9z/AO+wqzL8aWxk8Erp6SCRaJi2ihzdLeBVLKolIpATLZommmQb/nr99+vnQPrRXqN0x2Au/fggBQgAAQQhFgBhUnJwDKilSSGf34ARWzAD//x8YoVZrp+y3bd/+FmGATBgDNtRfpnBFpmz45zewnmQ1qxir14JyXmwQZmVGLkxlUQJ6BhiYLx4qkx0UCMZTFJb2D+AZbA7yP/+9Cevfk2IbcsP/Dii5yvuATRCCYEUBYpiAbMrJyyv7Aqwe34aEI+SKY8GEoEgEAAKYAEXMciFQngAodVbxgDwHosdq2hlJep2ZURAhggmwqeazZNW2g6+FWaD47X6ve9+NAs+xCZ5bkDWoMVzkcZkgCjIJ8gggAcQAAMVXz1aHmtLAbwySqsWHJakxalRYQlhcSXRUSMhk4G05epomR58aYIr6zjva8UVRRY0/fHPq+B0RNbA5PL45IDUDMYV1SjTzKKHIcSSqg0jM1Ui1BOkkpJmjHa907c03nU5CqGZSRTvOiOJOkHgUTXr6hSoaq7sdcveEySANLR9BMzJeDYgUqJNMU7M2gzBhVfscim+e6Otp2lVT045XsNdOvX1vmBDNUK8uqthYOcw1k2+9xSHV0IAIJNLgnIcGS910acpz0Ms+HkMlRJa1BTTRlPXAU3I0tOPGYf07pudnBofmpyfvrqt6qb5Cz293WLv3xqe9m76J02ZWw79rdnXVdtvH2iqH7yypKCr9Ei3YWNj03OSd3xzvHOtrjYmRM250vO9YjYppG+vNGapv62q9vDVirW/QO+yX27MpCv1EVbWnreKodjOzTqNuu2+qRruPzpbqXxYc1s790bz2HN3e1dqid+mpQXx43Y3GjV59rL/3JuOm9JBU72fGZ9cxuZ4/527D/OajBkWl3VtR7dEvbq92M3M7Y3Hrl+jVnix9pEnX7RfbI09TYzsD6sP50HYavZ3jcxvem9qKnaMV9R3j4P5Tfm+wYwL3NNTpDOinxt9nVmNT7LODjsHppQ13hiNRb+1sbLB32T0klXojM3zA4dKLC2sas7O+fbtPGw0d7u3ud496cke8fdc7Zv8ryK36Kjfz7Nv7tJnQ0YHewRNTc6zM4YGujmuMa65xXPOh8WFHW/PlBoXh3dn2eRye1rbOunp7Z2vxp31721wd+8+z3TuX/3T+D/c5bqXoZoylphkZGUZa6hhKLhbAQkSTC4MAJqEUmYLTYwRQas0t51hf9IY3/2o1mb4F+OD1269OD3//1Z82/F+kzJg+BywoAAj8VtAHI+T/0nsgeMbItgMHc6Ir1skQ0yxvEuOy+udZ61LM6G8C+AoBIl0EKw/Asj8yYezSCMCEmIOBJ/BHSRdSfEhXCONluolmF9PNFFuiB5FkkGahUCafQAhxDeY9nBLeR1CfcwQqYPDb5LOlzz6fDavmTVu0atmKff0W7Wu3y2fVlj1D/Lb4lTAsWnZgg8+uKYt27Vkd+yqbSqUqVahYb7epcmyFKwarSb92TacX1yo/Mb+D37ZT7T5RjYrKQ7fNRAuzWAXypFG7/NYsml87SXdg3wq/3Vkof09gk7ftaVSmzLLV0cQDc0rNf3u7shM6LXtuoIAJT7n/F1UCIf4R9b+ZzwM=') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAARgABAAAAAACIgAAAQGAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAZBEICoVohG4LGgABNgIkAzAEIAWEJgcgDAcb3gbILgZTkaWyOzIkSdb4cl2n56zL3vxhXjw8rNXe/zM7truIyDYim7EkYtGitZMKHhKELp4SHi/RqDf/o1f9ZPa0AoIhMsKSGTFrlweocnXvqnu9UcKVINxGp9USi5NndOGfGO1/AHXY/c9UWPbqUr39lmQ83rp4jEO1W2v0eXuQdAtQCJ9SSuNQw+BT9EUjmGHsyov4EIERIKVQCpVWCHQ2yYUcogwtsFsJvQCBzkQ5tObb5HuDjB/ioc3qMi+idxiQj/1FAEf8yXEdsJACJC3DMsw8fADAG7Zhiv+Lj1F4GLXbAHn9n4Gc5Etss0MIjcQqKHZBHzmcDALcvj/oRRKEVaIUQsYygEBCVPkNeREg/4FEgVVYgl46J4FlgCXUNhbDaG4BTC+HwsK6a0464YiD9hfwOSF6JYARWBdWFkBMeP19yEP2pCluiXG7ZUN0/Iol6XtSYmMGwyf3CczZ4+guC1g4yPzGsltbT58i8fesoldr9Ike/XiCucUToyCmVV1N+QkYlUpaTqC7p6Nd6sI5ZBwORRfjcs6iWztm8rfVODT3oKzB0HDfYlUWdGWB7CHLjzksQ5/iRJ22Jf1IvXM9OkdS1z2OadnbuvRY9Fh2TOUbmsjjupwLQ3cf3415HT4p5vKxl7+1Xo5gRKkQ0h6Odixzc4z4ghOfiTGobyknwRuQbyl4/YFNvN+0G+2erfY3Ygfwbfwg1uivnkW7p91Q21IOkjsg25JxBxwkpbLTBw03V/CnONVCz3QcNdWSoszn9bDZs7y0j4hTb5m9WGvT9humCx0Zj9ihpqHsBHdAviF3bDhJqWkkkW0iOubFcjtskDTWNEpuEGPQNxlzFZg7Td6YOmnfYOVyAelqbNKSHZDeSK5VEFTBbNb38tr6RwV5C+cO7umNbdfqjI4WurzHZ2UpZ8uulpTX+PNzs1upPYNxPQa9xdvhBueJjnZj4v7Q/qMzRx+FHiUS+IEQ1MyX3y4qul3uvgdyYgcqwyuwG073xYtiBQQ5LXu+zNX0Jwj/N6xiAX48vHCEn/7y/q8/wr4gu1mfhEqC4N/F8mKNeHF5F0AY9CgvQpcIRpIibUBBHyighgF8x9xGXtF4RzXWeYXE0GMKUbb4xt9YHTa5p06Nb+rC1Jq6NDGgHtiAUlV2KTYLRtaoK41v6qVGuv9omWicFuAzyE+LMcjLZVg7mouDE0OHxpALG+TiF2EU4BdQRy7Aa0QbWliES4BfIUw9TJOmntFCThXWtvULuE/utj2jR219/GqFgKBJ4b04VgaNdKNCLTmg21hh0iLMGTfacN9hMqMYTgHhVoHKMX8QRlAEX4MGDi4Mp1FD6g0L8GnAnTbssVyFxbCuHwwI7E+u/8pnAA==') format('woff2');}
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    .ph { transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      
+      @keyframes p0 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 4.0% { opacity: 0.2; transform: scale(0.45); }
+        10.0%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p0 { animation: p0 10s ease infinite; }
+    
+      @keyframes p1 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 6.2% { opacity: 0.2; transform: scale(0.45); }
+        12.2%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p1 { animation: p1 10s ease infinite; }
+    
+      @keyframes p2 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 8.4% { opacity: 0.2; transform: scale(0.45); }
+        14.4%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p2 { animation: p2 10s ease infinite; }
+    
+      @keyframes p3 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 10.6% { opacity: 0.2; transform: scale(0.45); }
+        16.6%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p3 { animation: p3 10s ease infinite; }
+    
+      @keyframes p4 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 12.8% { opacity: 0.2; transform: scale(0.45); }
+        18.8%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p4 { animation: p4 10s ease infinite; }
+    
+      @keyframes p5 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 15.0% { opacity: 0.2; transform: scale(0.45); }
+        21.0%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p5 { animation: p5 10s ease infinite; }
+    
+      @keyframes p6 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 17.2% { opacity: 0.2; transform: scale(0.45); }
+        23.2%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p6 { animation: p6 10s ease infinite; }
+    
+      @keyframes p7 {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        2%, 19.4% { opacity: 0.2; transform: scale(0.45); }
+        25.4%, 95% { opacity: 1; transform: scale(1); }
+      }
+      .p7 { animation: p7 10s ease infinite; }
+    
+    }
+  
+  </style>
+  
+    <rect x="0.75" y="0.75" width="1278.5" height="82.5" rx="18" fill="#0A0A0A" stroke="#262626" stroke-width="1.5"/>
+    <rect x="34" y="34" width="14" height="14" rx="3.5" fill="#B5B5B5"/>
+    <text x="58" y="47" font-size="19" font-weight="700" fill="#FFFFFF">Projects</text>
+    <text x="172" y="46" font-size="13.5" font-weight="400" fill="#9A9A9A">/  4 featured repositories</text>
+    <rect class="ph p0" x="1096" y="34" width="12" height="12" rx="3" fill="#3D3D3D"/><rect class="ph p1" x="1114" y="34" width="12" height="12" rx="3" fill="#6E6E6E"/><rect class="ph p2" x="1132" y="34" width="12" height="12" rx="3" fill="#B5B5B5"/><rect class="ph p3" x="1150" y="34" width="12" height="12" rx="3" fill="#FFFFFF"/><rect class="ph p4" x="1168" y="34" width="12" height="12" rx="3" fill="#3D3D3D"/><rect class="ph p5" x="1186" y="34" width="12" height="12" rx="3" fill="#6E6E6E"/><rect class="ph p6" x="1204" y="34" width="12" height="12" rx="3" fill="#B5B5B5"/><rect class="ph p7" x="1222" y="34" width="12" height="12" rx="3" fill="#FFFFFF"/>
+  
+</svg>

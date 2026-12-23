@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="224" viewBox="0 0 630 224" role="img" aria-label="MCPmg: Unified multi-host manager, health monitor, and doctor CLI for MCP servers. (TypeScript)">
+  <title>MCPmg: Unified multi-host manager, health monitor, and doctor CLI for MCP servers. (TypeScript)</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    .pb { transform-box: fill-box; transform-origin: center; }
+    .pc-body { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: no-preference) {
+      
+      @keyframes pb_0 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 4.00% { opacity: 0.15; transform: scaleY(0.35); }
+        9.00%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_0 { animation: pb_0 12s ease infinite; }
+    
+      @keyframes pb_1 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 5.10% { opacity: 0.15; transform: scaleY(0.35); }
+        10.10%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_1 { animation: pb_1 12s ease infinite; }
+    
+      @keyframes pb_2 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 6.20% { opacity: 0.15; transform: scaleY(0.35); }
+        11.20%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_2 { animation: pb_2 12s ease infinite; }
+    
+      @keyframes pb_3 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 7.30% { opacity: 0.15; transform: scaleY(0.35); }
+        12.30%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_3 { animation: pb_3 12s ease infinite; }
+    
+      @keyframes pb_4 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 8.40% { opacity: 0.15; transform: scaleY(0.35); }
+        13.40%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_4 { animation: pb_4 12s ease infinite; }
+    
+      @keyframes pb_5 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 9.50% { opacity: 0.15; transform: scaleY(0.35); }
+        14.50%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_5 { animation: pb_5 12s ease infinite; }
+    
+      @keyframes pb_6 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 10.60% { opacity: 0.15; transform: scaleY(0.35); }
+        15.60%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_6 { animation: pb_6 12s ease infinite; }
+    
+      @keyframes pb_7 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 11.70% { opacity: 0.15; transform: scaleY(0.35); }
+        16.70%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_7 { animation: pb_7 12s ease infinite; }
+    
+      @keyframes pb_8 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 12.80% { opacity: 0.15; transform: scaleY(0.35); }
+        17.80%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_8 { animation: pb_8 12s ease infinite; }
+    
+      @keyframes pb_9 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 13.90% { opacity: 0.15; transform: scaleY(0.35); }
+        18.90%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_9 { animation: pb_9 12s ease infinite; }
+    
+      @keyframes pb_10 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 15.00% { opacity: 0.15; transform: scaleY(0.35); }
+        20.00%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_10 { animation: pb_10 12s ease infinite; }
+    
+      @keyframes pb_11 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 16.10% { opacity: 0.15; transform: scaleY(0.35); }
+        21.10%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_11 { animation: pb_11 12s ease infinite; }
+    
+      @keyframes pb_12 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 17.20% { opacity: 0.15; transform: scaleY(0.35); }
+        22.20%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_12 { animation: pb_12 12s ease infinite; }
+    
+      @keyframes pb_13 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 18.30% { opacity: 0.15; transform: scaleY(0.35); }
+        23.30%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_13 { animation: pb_13 12s ease infinite; }
+    
+      @keyframes pb_14 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 19.40% { opacity: 0.15; transform: scaleY(0.35); }
+        24.40%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_14 { animation: pb_14 12s ease infinite; }
+    
+      @keyframes pb_15 {
+        0%, 100% { opacity: 1; transform: scaleY(1); }
+        2%, 20.50% { opacity: 0.15; transform: scaleY(0.35); }
+        25.50%, 94% { opacity: 1; transform: scaleY(1); }
+      }
+      .pb_15 { animation: pb_15 12s ease infinite; }
+    
+      @keyframes pcIn {
+        0%, 100% { opacity: 1; transform: translateY(0); }
+        2%, 10.0% { opacity: 0.3; transform: translateY(4px); }
+        20.0%, 94% { opacity: 1; transform: translateY(0); }
+      }
+      .pc-body { animation: pcIn 12s ease infinite; }
+    }
+  
+  </style>
+  
+    <rect x="0.75" y="0.75" width="628.5" height="222.5" rx="18" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+    <g><rect class="pb pb_0" x="30" y="22" width="11" height="5" rx="2" fill="#C9C9C9"/><rect class="pb pb_1" x="46" y="22" width="11" height="5" rx="2" fill="#C9C9C9"/><rect class="pb pb_2" x="62" y="22" width="11" height="5" rx="2" fill="#C9C9C9"/><rect class="pb pb_3" x="78" y="22" width="11" height="5" rx="2" fill="#C9C9C9"/><rect class="pb pb_4" x="94" y="22" width="11" height="5" rx="2" fill="#8E8E8E"/><rect class="pb pb_5" x="110" y="22" width="11" height="5" rx="2" fill="#8E8E8E"/><rect class="pb pb_6" x="126" y="22" width="11" height="5" rx="2" fill="#8E8E8E"/><rect class="pb pb_7" x="142" y="22" width="11" height="5" rx="2" fill="#8E8E8E"/><rect class="pb pb_8" x="158" y="22" width="11" height="5" rx="2" fill="#404040"/><rect class="pb pb_9" x="174" y="22" width="11" height="5" rx="2" fill="#404040"/><rect class="pb pb_10" x="190" y="22" width="11" height="5" rx="2" fill="#404040"/><rect class="pb pb_11" x="206" y="22" width="11" height="5" rx="2" fill="#404040"/><rect class="pb pb_12" x="222" y="22" width="11" height="5" rx="2" fill="#0A0A0A"/><rect class="pb pb_13" x="238" y="22" width="11" height="5" rx="2" fill="#0A0A0A"/><rect class="pb pb_14" x="254" y="22" width="11" height="5" rx="2" fill="#0A0A0A"/><rect class="pb pb_15" x="270" y="22" width="11" height="5" rx="2" fill="#0A0A0A"/></g>
+    <g class="pc-body">
+      <g transform="translate(28 44) scale(0.9167)"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5V4.5z" fill="none" stroke="#404040" stroke-width="1.9" stroke-linejoin="round"/><path d="M5 18.5A2.5 2.5 0 0 1 7.5 16H19" fill="none" stroke="#404040" stroke-width="1.9" stroke-linecap="round"/><line x1="9" y1="7" x2="15" y2="7" stroke="#404040" stroke-width="1.8" stroke-linecap="round"/></g>
+      <text x="60" y="61" font-size="18.5" font-weight="700" fill="#0A0A0A">MCPmg</text>
+      <text x="600" y="60" font-size="18" font-weight="700" fill="#5E5E5E" text-anchor="end">↗</text>
+      <text x="30" y="96" font-size="14" font-weight="400" fill="#5E5E5E">Unified multi-host manager, health monitor, and</text><text x="30" y="119" font-size="14" font-weight="400" fill="#5E5E5E">doctor CLI for MCP servers.</text>
+      <line x1="30" y1="156" x2="600" y2="156" stroke="#D9D9D9" stroke-width="1"/>
+      <rect x="30" y="177" width="11" height="11" rx="3" fill="#5E5E5E"/>
+      <text x="48" y="187" font-size="13" font-weight="700" fill="#0A0A0A">TypeScript</text>
+      <g>
+        <rect x="509.6" y="170" width="90.39999999999999" height="24" rx="7" fill="#EFEFEF" stroke="#D9D9D9" stroke-width="1"/>
+        <text x="554.8000000000001" y="186" font-size="11.5" font-weight="400" fill="#5E5E5E" text-anchor="middle">dev-tools</text>
+      </g><g>
+        <rect x="449.6" y="170" width="52" height="24" rx="7" fill="#EFEFEF" stroke="#D9D9D9" stroke-width="1"/>
+        <text x="475.6" y="186" font-size="11.5" font-weight="400" fill="#5E5E5E" text-anchor="middle">cli</text>
+      </g><g>
+        <rect x="389.6" y="170" width="52" height="24" rx="7" fill="#EFEFEF" stroke="#D9D9D9" stroke-width="1"/>
+        <text x="415.6" y="186" font-size="11.5" font-weight="400" fill="#5E5E5E" text-anchor="middle">mcp</text>
+      </g>
+    </g>
+  
+</svg>
